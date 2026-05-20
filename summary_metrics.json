@@ -1,0 +1,7 @@
+{
+  "rouge1": 0.3852,
+  "rouge2": 0.1641,
+  "rougeL": 0.3205,
+  "n": 120,
+  "model": "sshleifer/distilbart-cnn-6-6"
+}
